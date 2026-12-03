@@ -4933,5 +4933,784 @@
     ],
     "image": "img/rangement-petit-appartement-sous-le-canape.jpg",
     "render_hash": "018dc40fc2f5"
+  },
+  {
+    "id": "CSR-0113",
+    "slug": "rangement-maison-linge-de-table",
+    "board": "organisation-maison",
+    "kicker": "Linge de table",
+    "title": "Organisation maison : 5 idées pour ranger nappes et serviettes de table",
+    "description": "Nappes froissées, serviettes dépareillées : le linge de table se perd vite au fond d'un placard. Pliage à plat, piles par usage et étiquettes : 5 idées d'organisation maison pour un placard à linge net, et une astuce rangement pour retrouver la bonne nappe en un instant.",
+    "intro": "Le linge de table se range comme une armoire à linge : à plat, par usage et bien visible.",
+    "tips": [
+      {
+        "t": "Plier au même format",
+        "d": "Des piles régulières, faciles à attraper."
+      },
+      {
+        "t": "Un rayon par usage",
+        "d": "Quotidien d'un côté, fêtes de l'autre."
+      },
+      {
+        "t": "Ranger par lot",
+        "d": "Nappe et serviettes assorties ensemble."
+      },
+      {
+        "t": "Étiqueter l'étagère",
+        "d": "Chacun remet le linge au bon endroit."
+      },
+      {
+        "t": "Trier une fois par an",
+        "d": "Les pièces tachées ou abîmées sortent."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-08T07:40:00Z",
+    "image": "img/rangement-maison-linge-de-table.jpg",
+    "render_hash": "a1de73855240"
+  },
+  {
+    "id": "CSR-0114",
+    "slug": "rangement-cuisine-credence",
+    "board": "cuisine",
+    "kicker": "Crédence",
+    "title": "Rangement cuisine : 5 idées pour exploiter la crédence",
+    "description": "Le mur entre le plan de travail et les placards est souvent vide. Barre à crochets, petite étagère et porte-épices mural : 5 idées de rangement cuisine pour libérer le plan de travail d'une petite cuisine, avec une astuce rangement pour garder une crédence facile à nettoyer.",
+    "intro": "La crédence peut accueillir les objets du quotidien et rendre le plan de travail au repas.",
+    "tips": [
+      {
+        "t": "Une barre à crochets",
+        "d": "Louches et spatules suspendues."
+      },
+      {
+        "t": "Une petite étagère",
+        "d": "Huile, sel et poivre à hauteur d'yeux."
+      },
+      {
+        "t": "Loin des plaques",
+        "d": "Rien d'inflammable au-dessus de la cuisson."
+      },
+      {
+        "t": "Des objets utilisés",
+        "d": "Seulement ce qui sert chaque jour."
+      },
+      {
+        "t": "Un coup d'éponge",
+        "d": "Moins d'objets, nettoyage plus rapide."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-08T15:40:00Z",
+    "products": [
+      {
+        "name": "Barre de crédence avec crochets",
+        "url": "https://www.amazon.fr/s?k=barre+credence+crochets+cuisine&tag=chezsoirange-21",
+        "why": "Elle libère le plan de travail des ustensiles du quotidien."
+      },
+      {
+        "name": "Étagère murale de cuisine",
+        "url": "https://www.amazon.fr/s?k=etagere+murale+cuisine+petite&tag=chezsoirange-21",
+        "why": "Les condiments restent à portée de main sans encombrer."
+      }
+    ],
+    "image": "img/rangement-cuisine-credence.jpg",
+    "render_hash": "a7817fafc100"
+  },
+  {
+    "id": "CSR-0115",
+    "slug": "rangement-salle-de-bain-meuble-vasque-tiroirs",
+    "board": "salle-de-bain",
+    "kicker": "Tiroirs",
+    "title": "Rangement salle de bain : 5 idées pour organiser un meuble vasque à tiroirs",
+    "description": "Dans un meuble vasque à tiroirs, tout finit vite en vrac. Séparateurs, petits bacs et tri par personne : 5 idées de rangement salle de bain pour des tiroirs où l'on retrouve tout, et une astuce rangement pour contourner le siphon sans perdre de place.",
+    "intro": "Un tiroir bien découpé range deux fois plus qu'un tiroir où tout roule.",
+    "tips": [
+      {
+        "t": "Des séparateurs",
+        "d": "Chaque catégorie garde sa case."
+      },
+      {
+        "t": "Les flacons debout",
+        "d": "Ils ne fuient pas et se lisent mieux."
+      },
+      {
+        "t": "Un tiroir par personne",
+        "d": "Chacun gère son propre espace."
+      },
+      {
+        "t": "Autour du siphon",
+        "d": "Des bacs étroits de chaque côté."
+      },
+      {
+        "t": "Le quotidien devant",
+        "d": "Les réserves au fond du tiroir."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-09T07:40:00Z",
+    "image": "img/rangement-salle-de-bain-meuble-vasque-tiroirs.jpg",
+    "render_hash": "78f706fbe468"
+  },
+  {
+    "id": "CSR-0116",
+    "slug": "rangement-dressing-jeans-pantalons",
+    "board": "chambre-dressing",
+    "kicker": "Pantalons",
+    "title": "Rangement dressing : 5 idées pour ranger jeans et pantalons",
+    "description": "Les jeans s'empilent, les pantalons se froissent et la pile s'effondre. Cintres à barres, pliage roulé et tri par type : 5 idées de rangement dressing pour des pantalons visibles et sans plis, plus une astuce rangement pour une petite armoire de chambre.",
+    "intro": "Suspendus ou roulés, les pantalons prennent moins de place quand ils sont rangés par type.",
+    "tips": [
+      {
+        "t": "Des cintres à barres",
+        "d": "Plusieurs pantalons sur un seul cintre."
+      },
+      {
+        "t": "Les jeans roulés",
+        "d": "Debout dans un tiroir, tout se voit."
+      },
+      {
+        "t": "Trier par usage",
+        "d": "Travail, week-end et sport séparés."
+      },
+      {
+        "t": "Plier sur le pli",
+        "d": "Les pantalons habillés restent nets."
+      },
+      {
+        "t": "Un tri à chaque saison",
+        "d": "On garde ceux qui vont vraiment."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-09T15:40:00Z",
+    "products": [
+      {
+        "name": "Cintres multiples pour pantalons",
+        "url": "https://www.amazon.fr/s?k=cintre+multiple+pantalons&tag=chezsoirange-21",
+        "why": "Plusieurs pantalons tiennent sur une seule tringle."
+      },
+      {
+        "name": "Organisateur de tiroir en tissu",
+        "url": "https://www.amazon.fr/s?k=organisateur+tiroir+tissu+vetements&tag=chezsoirange-21",
+        "why": "Les jeans roulés restent debout et visibles."
+      }
+    ],
+    "image": "img/rangement-dressing-jeans-pantalons.jpg",
+    "render_hash": "acd44621536a"
+  },
+  {
+    "id": "CSR-0117",
+    "slug": "rangement-petit-appartement-velo-trottinette",
+    "board": "petit-appartement",
+    "kicker": "Vélo",
+    "title": "Rangement petit appartement : 5 idées pour ranger vélo et trottinette",
+    "description": "Un vélo dans un petit logement, c'est vite encombrant dans le couloir. Support mural, trottinette pliée et coin dédié près de l'entrée : 5 idées de rangement petit appartement et de rangement entrée maison pour circuler sans se cogner.",
+    "intro": "Un vélo ou une trottinette trouve sa place si on le range en hauteur ou contre un mur.",
+    "tips": [
+      {
+        "t": "Un support mural",
+        "d": "Le vélo à plat contre le mur."
+      },
+      {
+        "t": "Fixer dans du solide",
+        "d": "Chevilles adaptées au mur et au poids."
+      },
+      {
+        "t": "Plier la trottinette",
+        "d": "Elle se glisse derrière une porte."
+      },
+      {
+        "t": "Un tapis sous les roues",
+        "d": "Le sol reste propre les jours de pluie."
+      },
+      {
+        "t": "Casque et antivol groupés",
+        "d": "Un crochet près de la porte."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-10T07:40:00Z",
+    "image": "img/rangement-petit-appartement-velo-trottinette.jpg",
+    "render_hash": "ff484b619996"
+  },
+  {
+    "id": "CSR-0118",
+    "slug": "rangement-maison-couettes-oreillers",
+    "board": "organisation-maison",
+    "kicker": "Couettes",
+    "title": "Rangement maison : 5 idées pour ranger couettes et oreillers",
+    "description": "Couettes d'été et oreillers d'appoint prennent beaucoup de place dans l'armoire à linge. Housses respirantes, rangement en hauteur et dessous de lit : 5 idées de rangement maison et d'organisation maison pour libérer les placards sans abîmer le linge.",
+    "intro": "Bien protégées et rangées en hauteur, les couettes ne mangent plus toute l'armoire.",
+    "tips": [
+      {
+        "t": "Des housses respirantes",
+        "d": "Le linge reste sain, sans humidité."
+      },
+      {
+        "t": "Laver avant de ranger",
+        "d": "Jamais de couette humide au placard."
+      },
+      {
+        "t": "En haut de l'armoire",
+        "d": "On ne les sort que deux fois par an."
+      },
+      {
+        "t": "Sous le lit",
+        "d": "Les oreillers d'appoint pour les invités."
+      },
+      {
+        "t": "Une étiquette par housse",
+        "d": "Été, hiver ou invités en un coup d'œil."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-10T15:40:00Z",
+    "products": [
+      {
+        "name": "Housse de rangement pour couette",
+        "url": "https://www.amazon.fr/s?k=housse+rangement+couette+respirante&tag=chezsoirange-21",
+        "why": "Elle protège la couette de la poussière entre deux saisons."
+      },
+      {
+        "name": "Sac de rangement sous le lit",
+        "url": "https://www.amazon.fr/s?k=sac+rangement+sous+lit&tag=chezsoirange-21",
+        "why": "Les oreillers d'appoint se glissent sous le lit."
+      }
+    ],
+    "image": "img/rangement-maison-couettes-oreillers.jpg",
+    "render_hash": "95ef308bcaff"
+  },
+  {
+    "id": "CSR-0119",
+    "slug": "rangement-placard-cuisine-patisserie",
+    "board": "cuisine",
+    "kicker": "Pâtisserie",
+    "title": "Rangement placard cuisine : 5 idées pour les ingrédients de pâtisserie",
+    "description": "Farine, sucre, levure et pépites traînent dans des paquets entamés. Bocaux étiquetés, bac à pâtisserie et dates visibles : 5 idées de rangement placard cuisine pour préparer les gâteaux des fêtes sans tout chercher, et une astuce rangement contre le gaspillage.",
+    "intro": "Tout ce qu'il faut pour un gâteau réuni au même endroit, c'est du temps gagné.",
+    "tips": [
+      {
+        "t": "Des bocaux fermés",
+        "d": "Farine et sucre à l'abri des miettes."
+      },
+      {
+        "t": "Noter la date",
+        "d": "Sur le bocal, au marqueur effaçable."
+      },
+      {
+        "t": "Un bac à pâtisserie",
+        "d": "On le sort en entier sur la table."
+      },
+      {
+        "t": "Les petits sachets ensemble",
+        "d": "Levure et sucre vanillé dans une boîte."
+      },
+      {
+        "t": "Finir avant de racheter",
+        "d": "Un coup d'œil au placard avant les courses."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-11T07:40:00Z",
+    "image": "img/rangement-placard-cuisine-patisserie.jpg",
+    "render_hash": "3e003948bcae"
+  },
+  {
+    "id": "CSR-0120",
+    "slug": "rangement-salle-de-bain-pharmacie",
+    "board": "salle-de-bain",
+    "kicker": "Pharmacie",
+    "title": "Rangement salle de bain : 5 idées pour une trousse à pharmacie en ordre",
+    "description": "Boîtes ouvertes, notices perdues et produits périmés : la pharmacie familiale s'encombre vite. Boîte fermée, tri par usage et rangement en hauteur : 5 idées de rangement salle de bain et une astuce rangement pour garder les soins en sécurité, hors de portée des enfants.",
+    "intro": "Une pharmacie bien rangée se consulte en quelques secondes et reste hors de portée des enfants.",
+    "tips": [
+      {
+        "t": "Une boîte qui ferme",
+        "d": "Tout est regroupé et protégé."
+      },
+      {
+        "t": "Hors de portée des enfants",
+        "d": "En hauteur, jamais sur le rebord."
+      },
+      {
+        "t": "Trier par usage",
+        "d": "Pansements, soins, thermomètre à part."
+      },
+      {
+        "t": "Garder les notices",
+        "d": "Avec chaque boîte, toujours."
+      },
+      {
+        "t": "Vérifier les dates",
+        "d": "Les produits périmés à la pharmacie."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-11T15:40:00Z",
+    "products": [
+      {
+        "name": "Boîte à pharmacie avec poignée",
+        "url": "https://www.amazon.fr/s?k=boite+pharmacie+poignee+rangement&tag=chezsoirange-21",
+        "why": "Tous les soins sont réunis et faciles à transporter."
+      },
+      {
+        "name": "Étiquettes de rangement",
+        "url": "https://www.amazon.fr/s?k=etiquettes+rangement+boites&tag=chezsoirange-21",
+        "why": "Chaque compartiment se repère d'un coup d'œil."
+      }
+    ],
+    "image": "img/rangement-salle-de-bain-pharmacie.jpg",
+    "render_hash": "8264c364d140"
+  },
+  {
+    "id": "CSR-0121",
+    "slug": "rangement-chambre-commode",
+    "board": "chambre-dressing",
+    "kicker": "Commode",
+    "title": "Rangement chambre : 5 idées pour organiser une commode",
+    "description": "Une commode où l'on fouille chaque matin, c'est du temps perdu. Un tiroir par catégorie, pliage vertical et dessus dégagé : 5 idées de rangement chambre et de rangement dressing pour une commode pratique, avec une astuce rangement pour l'empêcher de basculer.",
+    "intro": "Une commode bien pensée remplace une petite armoire dans une chambre sans dressing.",
+    "tips": [
+      {
+        "t": "Un tiroir par catégorie",
+        "d": "T-shirts, pulls, pyjamas séparés."
+      },
+      {
+        "t": "Le pliage vertical",
+        "d": "Tout se voit d'un seul regard."
+      },
+      {
+        "t": "Lourd en bas",
+        "d": "Les tiroirs du bas pour les pulls."
+      },
+      {
+        "t": "Fixer au mur",
+        "d": "Indispensable avec des enfants."
+      },
+      {
+        "t": "Un dessus dégagé",
+        "d": "Une lampe, un plateau, pas plus."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-12T07:40:00Z",
+    "image": "img/rangement-chambre-commode.jpg",
+    "render_hash": "54990c3bd82d"
+  },
+  {
+    "id": "CSR-0122",
+    "slug": "rangement-cuisine-ustensiles-cuisson",
+    "board": "cuisine",
+    "kicker": "Ustensiles",
+    "title": "Rangement cuisine : 5 idées pour ranger les ustensiles près de la cuisson",
+    "description": "Spatules et louches envahissent le plan de travail près des plaques. Pot à ustensiles, tiroir dédié et tri des doublons : 5 idées de rangement cuisine pour cuisiner sans chercher, avec une astuce rangement pour garder un plan de travail dégagé.",
+    "intro": "Les ustensiles de cuisson se rangent là où on cuisine, mais pas en vrac sur le plan de travail.",
+    "tips": [
+      {
+        "t": "Un seul pot",
+        "d": "Les 5 ustensiles qu'on utilise vraiment."
+      },
+      {
+        "t": "Le reste en tiroir",
+        "d": "Un tiroir proche des plaques."
+      },
+      {
+        "t": "Pas trop près du feu",
+        "d": "Les poignées loin des flammes."
+      },
+      {
+        "t": "Chasser les doublons",
+        "d": "Une louche suffit souvent."
+      },
+      {
+        "t": "Un égouttoir à part",
+        "d": "Les ustensiles sèchent sans traîner."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-12T15:40:00Z",
+    "products": [
+      {
+        "name": "Pot à ustensiles de cuisine",
+        "url": "https://www.amazon.fr/s?k=pot+ustensiles+cuisine&tag=chezsoirange-21",
+        "why": "Il regroupe les indispensables à portée de main."
+      },
+      {
+        "name": "Range-couverts extensible",
+        "url": "https://www.amazon.fr/s?k=range+couverts+extensible+tiroir&tag=chezsoirange-21",
+        "why": "Il organise le tiroir des grands ustensiles."
+      },
+      {
+        "name": "Repose-cuillère",
+        "url": "https://www.amazon.fr/s?k=repose+cuillere+cuisine&tag=chezsoirange-21",
+        "why": "La louche ne salit plus le plan de travail."
+      }
+    ],
+    "image": "img/rangement-cuisine-ustensiles-cuisson.jpg",
+    "render_hash": "93b2890f68d2"
+  },
+  {
+    "id": "CSR-0123",
+    "slug": "rangement-petit-appartement-cuisine-ouverte",
+    "board": "petit-appartement",
+    "kicker": "Cuisine ouverte",
+    "title": "Rangement petit appartement : 5 idées pour une cuisine ouverte sur le salon",
+    "description": "Dans un petit logement, la cuisine ouverte se voit depuis le canapé. Portes fermées, plan de travail vide et îlot qui range : 5 idées de rangement petit appartement et de rangement cuisine pour une pièce de vie calme, plus une astuce rangement pour le soir.",
+    "intro": "Quand la cuisine se voit du salon, ce qui est caché compte autant que ce qui est rangé.",
+    "tips": [
+      {
+        "t": "Des rangements fermés",
+        "d": "La vaisselle derrière des portes."
+      },
+      {
+        "t": "Un plan de travail vide",
+        "d": "Seulement deux ou trois objets."
+      },
+      {
+        "t": "Un îlot ou une desserte",
+        "d": "Il range et sépare les espaces."
+      },
+      {
+        "t": "Des couleurs unies",
+        "d": "Contenants assortis, moins de bruit visuel."
+      },
+      {
+        "t": "Ranger avant le repas",
+        "d": "Le salon reste calme à table."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-13T07:40:00Z",
+    "image": "img/rangement-petit-appartement-cuisine-ouverte.jpg",
+    "render_hash": "560355ebf546"
+  },
+  {
+    "id": "CSR-0124",
+    "slug": "rangement-maison-cables-chargeurs",
+    "board": "organisation-maison",
+    "kicker": "Chargeurs",
+    "title": "Rangement maison : 5 idées pour ranger câbles et chargeurs",
+    "description": "Câbles emmêlés et chargeurs orphelins remplissent souvent un tiroir entier. Une boîte par usage, attaches et étiquettes : 5 idées de rangement maison et d'organisation maison pour retrouver le bon câble, et une astuce rangement pour trier ceux qui ne servent plus.",
+    "intro": "Un câble enroulé et étiqueté, c'est un câble qu'on retrouve sans tout vider.",
+    "tips": [
+      {
+        "t": "Une boîte compartimentée",
+        "d": "Un câble par case, sans nœuds."
+      },
+      {
+        "t": "Enrouler sans serrer",
+        "d": "Une attache souple, pas de pli."
+      },
+      {
+        "t": "Étiqueter chaque câble",
+        "d": "Téléphone, liseuse ou appareil photo."
+      },
+      {
+        "t": "Un coin recharge",
+        "d": "Un seul endroit pour tout brancher."
+      },
+      {
+        "t": "Trier les orphelins",
+        "d": "Sans appareil, ils partent au recyclage."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-13T15:40:00Z",
+    "products": [
+      {
+        "name": "Boîte de rangement compartimentée",
+        "url": "https://www.amazon.fr/s?k=boite+rangement+compartimentee&tag=chezsoirange-21",
+        "why": "Chaque câble garde sa case."
+      },
+      {
+        "name": "Attaches de câbles réutilisables",
+        "url": "https://www.amazon.fr/s?k=attache+cable+reutilisable&tag=chezsoirange-21",
+        "why": "Les câbles restent enroulés sans s'abîmer."
+      }
+    ],
+    "image": "img/rangement-maison-cables-chargeurs.jpg",
+    "render_hash": "5cfcd4c1d528"
+  },
+  {
+    "id": "CSR-0125",
+    "slug": "rangement-salle-de-bain-produits-entretien",
+    "board": "salle-de-bain",
+    "kicker": "Entretien",
+    "title": "Rangement salle de bain : 5 idées pour ranger les produits d'entretien",
+    "description": "Nettoyants, éponges et chiffons s'entassent sous le lavabo. Un seau à poignée, un tri simple et un rangement en sécurité : 5 idées de rangement salle de bain pour un meuble sous lavabo organisé, avec une astuce rangement pour nettoyer plus vite.",
+    "intro": "Les produits d'entretien de la salle de bain tiennent dans un seul contenant, rangé en sécurité.",
+    "tips": [
+      {
+        "t": "Un seau à poignée",
+        "d": "On l'emporte d'un coup pour nettoyer."
+      },
+      {
+        "t": "Fermer à clé si enfants",
+        "d": "Ou ranger en hauteur, sans exception."
+      },
+      {
+        "t": "Pas de mélange",
+        "d": "Chaque produit dans son flacon d'origine."
+      },
+      {
+        "t": "Deux ou trois produits",
+        "d": "Un nettoyant, un anticalcaire suffisent."
+      },
+      {
+        "t": "Chiffons séchés",
+        "d": "Jamais rangés humides dans le meuble."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-14T07:40:00Z",
+    "image": "img/rangement-salle-de-bain-produits-entretien.jpg",
+    "render_hash": "a6a3a1d576ed"
+  },
+  {
+    "id": "CSR-0126",
+    "slug": "rangement-cuisine-verres-tasses",
+    "board": "cuisine",
+    "kicker": "Verres",
+    "title": "Rangement cuisine : 5 idées pour ranger verres et tasses",
+    "description": "Les verres s'entrechoquent et les tasses s'empilent au risque de tomber. Étagère d'appoint, crochets et tri des dépareillés : 5 idées de rangement cuisine et de rangement placard cuisine pour gagner de la place, avec une astuce rangement près du coin café.",
+    "intro": "Verres et tasses prennent moins de place quand on exploite la hauteur du placard.",
+    "tips": [
+      {
+        "t": "Une étagère d'appoint",
+        "d": "Elle double la surface du placard."
+      },
+      {
+        "t": "Des crochets à tasses",
+        "d": "Les anses suspendues sous l'étagère."
+      },
+      {
+        "t": "Pas de grandes piles",
+        "d": "Deux tasses maximum l'une sur l'autre."
+      },
+      {
+        "t": "Près du lave-vaisselle",
+        "d": "On range en un seul geste."
+      },
+      {
+        "t": "Trier les dépareillés",
+        "d": "On garde un service complet."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-14T15:40:00Z",
+    "products": [
+      {
+        "name": "Étagère d'appoint pour placard",
+        "url": "https://www.amazon.fr/s?k=etagere+appoint+placard+cuisine&tag=chezsoirange-21",
+        "why": "Elle double la surface utile du placard."
+      },
+      {
+        "name": "Crochets à tasses sous étagère",
+        "url": "https://www.amazon.fr/s?k=crochets+tasses+sous+etagere&tag=chezsoirange-21",
+        "why": "Les tasses se suspendent sans perçage."
+      }
+    ],
+    "image": "img/rangement-cuisine-verres-tasses.jpg",
+    "render_hash": "71b09cc8b8cb"
+  },
+  {
+    "id": "CSR-0127",
+    "slug": "rangement-dressing-sous-vetements-chaussettes",
+    "board": "chambre-dressing",
+    "kicker": "Chaussettes",
+    "title": "Rangement dressing : 5 idées pour les sous-vêtements et les chaussettes",
+    "description": "Le tiroir à chaussettes déborde et les paires se perdent. Séparateurs, pliage en carré et tri régulier : 5 idées de rangement dressing et de rangement chambre pour un tiroir où tout se voit, et une astuce rangement pour ne plus chercher la paire assortie.",
+    "intro": "Un petit tiroir bien découpé suffit souvent pour tous les sous-vêtements.",
+    "tips": [
+      {
+        "t": "Des séparateurs",
+        "d": "Chaussettes, collants et lingerie à part."
+      },
+      {
+        "t": "Plier en carré",
+        "d": "Les paires restent ensemble."
+      },
+      {
+        "t": "Ranger debout",
+        "d": "Tout se voit en ouvrant le tiroir."
+      },
+      {
+        "t": "Les collants roulés",
+        "d": "Ils ne filent plus en vrac."
+      },
+      {
+        "t": "Trier les orphelines",
+        "d": "Une chaussette seule ne revient pas."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-15T07:40:00Z",
+    "image": "img/rangement-dressing-sous-vetements-chaussettes.jpg",
+    "render_hash": "ae107a6fdf7d"
+  },
+  {
+    "id": "CSR-0128",
+    "slug": "rangement-buanderie-lessive-produits",
+    "board": "organisation-maison",
+    "kicker": "Lessive",
+    "title": "Rangement buanderie : 5 idées pour ranger la lessive en sécurité",
+    "description": "Lessive, adoucissant et détachants encombrent souvent le dessus de la machine. Étagère au-dessus du lave-linge, bac dédié et rangement en hauteur : 5 idées de rangement buanderie et d'organisation maison pour un coin lessive sûr et pratique.",
+    "intro": "Un coin lessive rangé, c'est moins de flacons qui traînent et plus de sécurité.",
+    "tips": [
+      {
+        "t": "Une étagère au-dessus",
+        "d": "La lessive à portée de main."
+      },
+      {
+        "t": "Hors de portée des enfants",
+        "d": "Capsules et détachants en hauteur."
+      },
+      {
+        "t": "Un bac par usage",
+        "d": "Lavage d'un côté, soins de l'autre."
+      },
+      {
+        "t": "Bien refermer",
+        "d": "Les flacons debout, bouchons serrés."
+      },
+      {
+        "t": "Un panier de tri",
+        "d": "Blanc et couleurs séparés d'avance."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-15T15:40:00Z",
+    "products": [
+      {
+        "name": "Étagère au-dessus du lave-linge",
+        "url": "https://www.amazon.fr/s?k=etagere+dessus+lave+linge&tag=chezsoirange-21",
+        "why": "Elle libère le sol et garde la lessive en hauteur."
+      },
+      {
+        "name": "Panier à linge à compartiments",
+        "url": "https://www.amazon.fr/s?k=panier+linge+compartiments&tag=chezsoirange-21",
+        "why": "Le tri du linge se fait au fil de la semaine."
+      }
+    ],
+    "image": "img/rangement-buanderie-lessive-produits.jpg",
+    "render_hash": "cdef87093832"
+  },
+  {
+    "id": "CSR-0129",
+    "slug": "rangement-petit-appartement-niche-renfoncement",
+    "board": "petit-appartement",
+    "kicker": "Renfoncement",
+    "title": "Rangement petit appartement : 5 idées pour une niche ou un renfoncement",
+    "description": "Un renfoncement à côté d'une cheminée ou d'un mur reste souvent vide. Étagères sur mesure, rideau et petit bureau : 5 idées de rangement petit appartement pour transformer une niche en vrai rangement, avec une astuce rangement pour garder un ensemble léger.",
+    "intro": "Une niche bien aménagée devient un placard, une bibliothèque ou un coin bureau.",
+    "tips": [
+      {
+        "t": "Des étagères sur mesure",
+        "d": "Elles épousent la largeur exacte."
+      },
+      {
+        "t": "Un rideau devant",
+        "d": "Le rangement disparaît en un geste."
+      },
+      {
+        "t": "Un petit bureau",
+        "d": "Une tablette et une chaise suffisent."
+      },
+      {
+        "t": "Des paniers en bas",
+        "d": "Pour les objets moins jolis."
+      },
+      {
+        "t": "Laisser respirer",
+        "d": "Quelques espaces vides allègent l'ensemble."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-16T07:40:00Z",
+    "image": "img/rangement-petit-appartement-niche-renfoncement.jpg",
+    "render_hash": "e65ccbec5b9a"
+  },
+  {
+    "id": "CSR-0130",
+    "slug": "rangement-salle-de-bain-accessoires-coiffure",
+    "board": "salle-de-bain",
+    "kicker": "Coiffure",
+    "title": "Rangement salle de bain : 5 idées pour les accessoires de coiffure",
+    "description": "Brosses, élastiques et pinces finissent éparpillés autour du lavabo. Boîte compartimentée, pot à brosses et petit tiroir : 5 idées de rangement salle de bain pour un plan dégagé, avec une astuce rangement pour toute la famille.",
+    "intro": "Les petits accessoires de coiffure se rangent bien dès qu'ils ont chacun leur place.",
+    "tips": [
+      {
+        "t": "Une boîte à cases",
+        "d": "Élastiques et pinces séparés."
+      },
+      {
+        "t": "Un pot pour les brosses",
+        "d": "Debout, elles sèchent mieux."
+      },
+      {
+        "t": "Nettoyer les brosses",
+        "d": "Une fois par semaine, sans effort."
+      },
+      {
+        "t": "Un panier par personne",
+        "d": "Chacun retrouve ses affaires."
+      },
+      {
+        "t": "Trier les élastiques",
+        "d": "On garde ceux qui tiennent encore."
+      }
+    ],
+    "visual": "render",
+    "ai_visual": false,
+    "in_feed": true,
+    "publish_at": "2026-12-16T15:40:00Z",
+    "products": [
+      {
+        "name": "Boîte de rangement à compartiments",
+        "url": "https://www.amazon.fr/s?k=boite+compartiments+accessoires+cheveux&tag=chezsoirange-21",
+        "why": "Élastiques et pinces gardent chacun leur case."
+      },
+      {
+        "name": "Pot à brosses",
+        "url": "https://www.amazon.fr/s?k=pot+rangement+brosses+cheveux&tag=chezsoirange-21",
+        "why": "Les brosses restent debout et sèchent mieux."
+      }
+    ],
+    "image": "img/rangement-salle-de-bain-accessoires-coiffure.jpg",
+    "render_hash": "8667325e9e04"
   }
 ]
