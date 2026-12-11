@@ -1,6 +1,8 @@
 {
- "built_at": "2026-12-09T22:46:42.949809+00:00",
+ "built_at": "2026-12-11T00:45:28.548046+00:00",
  "live": [
+  "CSR-0118",
+  "CSR-0117",
   "CSR-0116",
   "CSR-0115",
   "CSR-0114",
@@ -118,8 +120,6 @@
   "CSR-0004"
  ],
  "queue": [
-  "CSR-0117",
-  "CSR-0118",
   "CSR-0119",
   "CSR-0120",
   "CSR-0121",
@@ -133,10 +133,10 @@
   "CSR-0129",
   "CSR-0130"
  ],
- "next_release": "2026-12-10T07:40:00Z",
+ "next_release": "2026-12-11T07:40:00Z",
  "undated": [],
  "deploy": "success",
  "page_url": "https://juliatxr.github.io/",
- "run": "https://github.com/JuliaTxr/JuliaTxr.github.io/actions/runs/48423756078",
- "checked_at": "2026-12-09T22:46:57.607272Z"
+ "run": "https://github.com/JuliaTxr/JuliaTxr.github.io/actions/runs/48684329718",
+ "checked_at": "2026-12-11T00:45:37.190792Z"
 }
