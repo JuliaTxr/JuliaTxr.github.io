@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-22T15:20:29.351579+00:00",
+ "built_at": "2026-12-22T21:05:55.680738+00:00",
  "live": [
   "CSR-0130",
   "CSR-0129",
@@ -136,6 +136,6 @@
  "undated": [],
  "deploy": "success",
  "page_url": "https://juliatxr.github.io/",
- "run": "https://github.com/JuliaTxr/JuliaTxr.github.io/actions/runs/51094102675",
- "checked_at": "2026-12-22T15:20:38.902824Z"
+ "run": "https://github.com/JuliaTxr/JuliaTxr.github.io/actions/runs/51169680213",
+ "checked_at": "2026-12-22T21:06:03.581836Z"
 }
